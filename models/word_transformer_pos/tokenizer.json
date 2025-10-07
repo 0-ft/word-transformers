@@ -1,0 +1,516 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<bos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<eos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<en>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 4,
+      "content": "<es>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 5,
+      "content": "<adv>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 6,
+      "content": "<prep>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 7,
+      "content": "<n>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 8,
+      "content": "<v>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 9,
+      "content": "<interj>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 10,
+      "content": "<cardinal num>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 11,
+      "content": "<pron>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 12,
+      "content": "<adj>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 13,
+      "content": "<conj>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 14,
+      "content": "<art>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 15,
+      "content": "<determiner>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 16,
+      "content": "<num>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": {
+    "type": "Sequence",
+    "normalizers": [
+      {
+        "type": "NFD"
+      },
+      {
+        "type": "StripAccents"
+      }
+    ]
+  },
+  "pre_tokenizer": null,
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": null,
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "<pad>": 0,
+      "<bos>": 1,
+      "<eos>": 2,
+      "<en>": 3,
+      "<es>": 4,
+      "<adv>": 5,
+      "<prep>": 6,
+      "<n>": 7,
+      "<v>": 8,
+      "<interj>": 9,
+      "<cardinal num>": 10,
+      "<pron>": 11,
+      "<adj>": 12,
+      "<conj>": 13,
+      "<art>": 14,
+      "<determiner>": 15,
+      "<num>": 16,
+      "a": 17,
+      "b": 18,
+      "c": 19,
+      "d": 20,
+      "e": 21,
+      "f": 22,
+      "g": 23,
+      "h": 24,
+      "i": 25,
+      "j": 26,
+      "k": 27,
+      "l": 28,
+      "m": 29,
+      "n": 30,
+      "o": 31,
+      "p": 32,
+      "q": 33,
+      "r": 34,
+      "s": 35,
+      "t": 36,
+      "u": 37,
+      "v": 38,
+      "w": 39,
+      "x": 40,
+      "y": 41,
+      "z": 42,
+      "ar": 43,
+      "er": 44,
+      "en": 45,
+      "on": 46,
+      "an": 47,
+      "in": 48,
+      "ti": 49,
+      "al": 50,
+      "or": 51,
+      "es": 52,
+      "te": 53,
+      "ad": 54,
+      "ci": 55,
+      "re": 56,
+      "is": 57,
+      "co": 58,
+      "le": 59,
+      "ro": 60,
+      "ra": 61,
+      "ta": 62,
+      "to": 63,
+      "lo": 64,
+      "la": 65,
+      "li": 66,
+      "ch": 67,
+      "ri": 68,
+      "ca": 69,
+      "se": 70,
+      "us": 71,
+      "di": 72,
+      "de": 73,
+      "ma": 74,
+      "un": 75,
+      "mo": 76,
+      "ter": 77,
+      "as": 78,
+      "men": 79,
+      "mi": 80,
+      "ce": 81,
+      "con": 82,
+      "ab": 83,
+      "qu": 84,
+      "cu": 85,
+      "so": 86,
+      "si": 87,
+      "po": 88,
+      "cion": 89,
+      "do": 90,
+      "me": 91,
+      "mp": 92,
+      "tion": 93,
+      "tu": 94,
+      "th": 95,
+      "fi": 96,
+      "pi": 97,
+      "tar": 98,
+      "ado": 99
+    },
+    "merges": [
+      [
+        "a",
+        "r"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "t",
+        "i"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "t",
+        "e"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "c",
+        "i"
+      ],
+      [
+        "r",
+        "e"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "c",
+        "o"
+      ],
+      [
+        "l",
+        "e"
+      ],
+      [
+        "r",
+        "o"
+      ],
+      [
+        "r",
+        "a"
+      ],
+      [
+        "t",
+        "a"
+      ],
+      [
+        "t",
+        "o"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "l",
+        "a"
+      ],
+      [
+        "l",
+        "i"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "r",
+        "i"
+      ],
+      [
+        "c",
+        "a"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "u",
+        "s"
+      ],
+      [
+        "d",
+        "i"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "m",
+        "a"
+      ],
+      [
+        "u",
+        "n"
+      ],
+      [
+        "m",
+        "o"
+      ],
+      [
+        "t",
+        "er"
+      ],
+      [
+        "a",
+        "s"
+      ],
+      [
+        "m",
+        "en"
+      ],
+      [
+        "m",
+        "i"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "c",
+        "on"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "q",
+        "u"
+      ],
+      [
+        "c",
+        "u"
+      ],
+      [
+        "s",
+        "o"
+      ],
+      [
+        "s",
+        "i"
+      ],
+      [
+        "p",
+        "o"
+      ],
+      [
+        "ci",
+        "on"
+      ],
+      [
+        "d",
+        "o"
+      ],
+      [
+        "m",
+        "e"
+      ],
+      [
+        "m",
+        "p"
+      ],
+      [
+        "ti",
+        "on"
+      ],
+      [
+        "t",
+        "u"
+      ],
+      [
+        "t",
+        "h"
+      ],
+      [
+        "f",
+        "i"
+      ],
+      [
+        "p",
+        "i"
+      ],
+      [
+        "t",
+        "ar"
+      ],
+      [
+        "ad",
+        "o"
+      ]
+    ]
+  }
+}
